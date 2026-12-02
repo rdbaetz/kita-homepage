@@ -230,4 +230,5 @@ Zuordnung der geplanten Inhalte:
 - **Im Frühling fliegen drei Schmetterlinge** quer durchs Bild statt fallender Blütenblätter (die wirkten unpassend).
 - **Im Sommer schweben Pusteblumen-Samen** von der Wiese schräg nach oben (vorher nur die Sonne). Seifenblasen und Hummeln wurden verworfen.
 - **Die Jahreszeit wechselt zum astronomischen Termin** statt am Monatsersten: Frühling ab 20.3., Sommer ab 21.6., Herbst ab 23.9., Winter ab 21.12. (feste Tage, je nach Jahr ±1 Tag). So liegt z. B. Anfang Dezember noch Herbstlaub und erst ab Weihnachten Schnee.
+- Nachtrag 2026-12-02: **Der Winter beginnt schon am 1.12.** (Adventszeit) statt am 21.12. und dauert bis 19.3.; der Herbst also nur noch 23.9.–30.11. Die übrigen Wechsel bleiben astronomisch.
 - Offen: Das Grundbild zeigt eigentlich Frühling (blühende Kastanie); eine Herbstfassung wäre auf dem gleichen Weg möglich.
